@@ -1,60 +1,93 @@
-# 👋 Hi, I'm Piyush Singh
-🌟 Analog/Mixed-Signal IC Design Enthusiast | **Cadence Virtuoso · Spectre · CMOS Circuit Design**
-🔧 Also skilled in **Embedded Systems, PCB Design, and IoT Prototyping**
-🚀 Focused on building and characterizing analog building blocks — op-amps, references, and beyond — with rigorous, datasheet-style validation
+<img src="assets/header.svg" alt="Piyush Singh - Analog/Mixed-Signal IC Design, RTL Hardware, Embedded Systems" width="100%"/>
+
+I design and characterize analog building blocks at transistor level, and I am building an FPGA hardware accelerator in SystemVerilog. Every project is written up with full methodology: what was measured, how, and why the numbers look the way they do.
+
+**Electronics and Communication Engineering, IIT (ISM) Dhanbad** · CGPA 8.97 / 10 · Expected 2028
+
+[Portfolio](https://piyush3i2.github.io) · [LinkedIn](https://www.linkedin.com/in/piyush-singh-95bba1321) · [Email](mailto:singhpiyush875685@gmail.com)
 
 ---
 
-## 🔹 About Me
-- 🎓 B.Tech in **Electronics & Communication Engineering**, **IIT (ISM) Dhanbad**
-- 🔬 Design and characterize **CMOS analog circuits** in **Cadence Virtuoso**, using generic PDKs (GPDK180, GPDK090)
-- 📊 Strong emphasis on **full-spec characterization** — gain, bandwidth, stability, PSRR, CMRR, noise, and power — not just functional verification
-- 🧠 Comfortable tracing simulation results back to root-cause circuit behavior (e.g., diagnosing a stability issue back to a missing compensation resistor)
-- 💼 Background in embedded systems and IoT gives me a practical, system-level view of where analog blocks fit into larger designs
-- ✨ Believer in **continuous learning & documenting work thoroughly** — every project is written up with full methodology, not just results
+## Analog IC design
+
+### [Two-stage CMOS op-amp, GPDK180](https://github.com/piyush3i2/opamp-two-stage-gpdk180)
+
+Folded-cascode input stage, push-pull output, Miller compensation, 1.8 V supply. Designed in Cadence Virtuoso and characterized in Spectre.
+
+<img src="assets/opamp-specs.svg" alt="Op-amp measured specifications" width="100%"/>
+
+<img src="assets/opamp-bode.svg" alt="Op-amp open-loop Bode plot model" width="100%"/>
+
+The phase margin came out low (about 27 degrees). Ringing in the transient step response and peaking in the closed-loop AC response pointed to the same cause: the compensation capacitor had no series nulling resistor, so the right-half-plane zero was left uncancelled. Adding that resistor trades a little GBW for a phase margin near 60 degrees.
+
+### [Bandgap voltage reference, GPDK090](https://github.com/piyush3i2/bandgap-reference-gpdk090)
+
+BJT based PTAT plus CTAT core with self-biased current mirrors. Characterized from -50 °C to 150 °C, across supply variation, and through startup.
+
+<img src="assets/bandgap-tc.svg" alt="Bandgap reference voltage versus temperature" width="100%"/>
 
 ---
 
-## 🔹 Skills & Tools
+## Digital hardware
 
-**Analog/Mixed-Signal IC Design**
-- Cadence Virtuoso (Schematic Capture, ADE L/XL)
-- Spectre Simulation (DC, AC, Transient, Noise Analysis)
-- CMOS Analog Circuit Design (Op-Amps, Bandgap References, Current Mirrors, Biasing Techniques)
-- GPDK180 / GPDK090 Generic PDKs
-- Circuit Characterization: Gain, GBW, Phase Margin, Slew Rate, CMRR, PSRR, ICMR, Noise, Power
+### [FPGA CNN accelerator](https://github.com/piyush3i2/CNN-Accelerator) (in progress)
 
-**Embedded / Hardware**
-- Arduino, ESP32, Sensor Integration
-- PCB Design
+A custom RTL accelerator for a simplified LeNet model: 8 x 8 inputs, 3 x 3 convolution kernels, parallel MAC datapath, targeting 600 clock cycles per inference. A Python reference model generates the expected outputs that the SystemVerilog testbench checks against.
 
-**Software / Tools**
-- Python, C, C++, Kotlin, Flutter
-- Git, Xilinx Vivado, MATLAB
-
----
-
-## 🔹 Featured Analog IC Design Projects
-
-- 📌 **[Two-Stage Op-Amp — GPDK180](https://github.com/piyush3i2/opamp-two-stage-gpdk180)**
-  Folded-cascode input, push-pull output, Miller-compensated two-stage op-amp. Fully characterized: 70dB DC gain, ~500MHz+ GBW, CMRR/PSRR, noise, and power — with root-cause analysis of a phase margin limitation traced back to the compensation network.
-
-- 📌 **[Bandgap Voltage Reference — GPDK090](https://github.com/piyush3i2/bandgap-reference-gpdk090)**
-  Bipolar (BJT ΔVBE) PTAT/CTAT bandgap core. Characterized across temperature (−50°C to 150°C), supply variation, and startup behavior — with cross-validated PSRR and line regulation results.
+```mermaid
+flowchart LR
+    subgraph SW["Python reference model"]
+        A["Quantized weights<br/>and test images"] --> B["Golden outputs"]
+    end
+    subgraph HW["SystemVerilog RTL"]
+        C["Input / weight RAM<br/>ram_1r1w, ram_dc_1r1w"] --> D["Parallel MAC array<br/>mac_unit"]
+        D --> E["Requantize<br/>requantize"]
+        E --> F["Feature map RAM"]
+        F -->|next layer| D
+        G["Control FSM<br/>cnn_accel_core"] -.-> C
+        G -.-> D
+        G -.-> E
+    end
+    A --> C
+    F --> H{"Testbench<br/>compare"}
+    B --> H
+```
 
 ---
 
-## 🔹 Other Projects & Experience
+## Embedded and PCB
 
-- 🛠️ **IIT (ISM) Dhanbad – EC IoT Club (Member)** — Contributed to IoT and embedded systems projects, collaborating on electronics and app-based solutions.
-- 📌 **Medical Sensor System** — Designed PCB and integrated an SPO2 sensor for health monitoring.
-- 📌 **Chatting App** — Real-time communication app built with Flutter & Kotlin.
+| Project | What it is |
+|---|---|
+| [Custom dev board](https://github.com/piyush3i2/Custom-Dev-Board) | RP2040 and ESP32 on one PCB for IoT and embedded work |
+| [microPad](https://github.com/piyush3i2/microPad) | RP2040 6-key macro pad with RGB LEDs and an OLED, KMK firmware |
+| [Optical SpO2 and heart-rate sensor](https://github.com/piyush3i2/DIY-Optical-SpO-Heart-Rate-Sensor) | Red / IR PPG front end with analog conditioning and AC/DC ratio SpO2 estimation |
+| Closed-loop DC motor controller | Analog PWM controller with op-amps, active filters and MOSFET drivers |
+
+---
+
+## Experience
+
+<img src="assets/timeline.svg" alt="Education and experience timeline" width="100%"/>
+
+- **Hardware Engineering Intern, Wadhwani Innovation Network CoE** (Feb to Jul 2026). C/C++ firmware for STM32 to read industrial sensors for a mining dump truck digital twin. Bench debugging of I2C, SPI and UART with an oscilloscope.
+- **Research Intern, DRDO Scientific Analysis Group** (May to Jul 2026). Photonic integrated circuits for optical communication, and quantum key distribution protocols.
 
 ---
 
-## 🔹 Connect with Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/piyush-singh-95bba1321)
-- 📧 Email: singhpiyush875685@gmail.com
+## Tools
+
+| Area | Tools |
+|---|---|
+| Analog IC | Cadence Virtuoso, Spectre, SPICE, GPDK180, GPDK090 |
+| Digital | SystemVerilog, Xilinx Vivado, FPGA prototyping |
+| Embedded and PCB | STM32, RP2040, ESP32, Arduino, KiCad |
+| Programming | C, C++, Python, MATLAB |
+| Lab | Oscilloscope, function generator, DAQ, multimeter |
 
 ---
-⭐ *"Striving to innovate, learn, and create solutions that matter."*
+
+## Recognition
+
+- Top 10 of 1,500 teams, Caterpillar Tech Challenge
+- Top 1 percent, JEE

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Op-amp measured specifications">
+<style>
+  .bg{fill:#ffffff} .card{fill:#f6f8fa;stroke:#d0d7de}
+  .t{fill:#1f2328;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .m{fill:#59636e;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+  .grid{stroke:#d8dee4;stroke-width:1}
+  .axis{stroke:#818b98;stroke-width:1}
+  .c1{stroke:#0969da;fill:none;stroke-width:2.5}
+  .c2{stroke:#bf8700;fill:none;stroke-width:2.5}
+  .f1{fill:#0969da} .f2{fill:#bf8700} .f3{fill:#1a7f37}
+  .s3{stroke:#1a7f37} .dash{stroke-dasharray:4 4}
+  .band{fill:#0969da;fill-opacity:.08}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1117} .card{fill:#161b22;stroke:#30363d}
+    .t{fill:#e6edf3} .m{fill:#9198a1}
+    .grid{stroke:#21262d} .axis{stroke:#656c76}
+    .c1{stroke:#4493f8} .c2{stroke:#d29922}
+    .f1{fill:#4493f8} .f2{fill:#d29922} .f3{fill:#3fb950} .s3{stroke:#3fb950}
+    .band{fill:#4493f8;fill-opacity:.12}
+  }
+</style><rect class="bg" width="900" height="250" rx="8"/><text class="t" x="24" y="30" font-size="16" font-weight="600">Op-amp measured specifications (Spectre, GPDK180)</text><rect class="card" x="24" y="50" width="204" height="72" rx="6"/><text class="m" x="38" y="76" font-size="12">DC gain</text><text class="t" x="38" y="104" font-size="20" font-weight="600">70 dB</text><rect class="card" x="240" y="50" width="204" height="72" rx="6"/><text class="m" x="254" y="76" font-size="12">GBW</text><text class="t" x="254" y="104" font-size="20" font-weight="600">~520 MHz</text><rect class="card" x="456" y="50" width="204" height="72" rx="6"/><text class="m" x="470" y="76" font-size="12">CMRR</text><text class="t" x="470" y="104" font-size="20" font-weight="600">73 dB</text><rect class="card" x="672" y="50" width="204" height="72" rx="6"/><text class="m" x="686" y="76" font-size="12">PSRR+ / PSRR-</text><text class="t" x="686" y="104" font-size="20" font-weight="600">53 / 62.4 dB</text><rect class="card" x="24" y="134" width="204" height="72" rx="6"/><text class="m" x="38" y="160" font-size="12">Slew rate (r / f)</text><text class="t" x="38" y="188" font-size="20" font-weight="600">101 / 126 V/µs</text><rect class="card" x="240" y="134" width="204" height="72" rx="6"/><text class="m" x="254" y="160" font-size="12">Input noise</text><text class="t" x="254" y="188" font-size="20" font-weight="600">~22 nV/√Hz</text><rect class="card" x="456" y="134" width="204" height="72" rx="6"/><text class="m" x="470" y="160" font-size="12">Power @ 1.8 V</text><text class="t" x="470" y="188" font-size="20" font-weight="600">421.64 µW</text><rect class="card" x="672" y="134" width="204" height="72" rx="6"/><text class="m" x="686" y="160" font-size="12">ICMR</text><text class="t" x="686" y="188" font-size="20" font-weight="600">0 - 1.12 V</text><text class="m" x="24" y="236" font-size="11">Each value from a dedicated testbench: DC-servo loop for open-loop gain, unity buffer for ICMR and slew, supply-injected AC for PSRR.</text></svg>
