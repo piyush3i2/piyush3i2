@@ -67,20 +67,6 @@ I design CMOS analog circuits at transistor level and characterize them like a d
 
 ---
 
-## Experience
-
-| Role | Where | When |
-|---|---|---|
-| Hardware Engineering Intern: STM32 firmware for industrial sensors in a mining truck digital twin, bench debugging of I2C / SPI / UART | Wadhwani Innovation Network CoE | Feb to Jul 2026 |
-| Research Intern: photonic integrated circuits and quantum key distribution | DRDO, Scientific Analysis Group | May to Jul 2026 |
-
-## Achievements
-
-- Top 10 of 1,500 teams in the Caterpillar Tech Challenge
-- Top 1 percent in JEE
-
----
-
 ## Connect with me
 
 | | |
