@@ -14,7 +14,7 @@ I design CMOS analog circuits at transistor level and characterize them like a d
 
 <a href="https://piyush3i2.github.io"><img src="https://img.shields.io/badge/Portfolio-piyush3i2.github.io-1f2328?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/piyush-singh-95bba1321"><img src="https://img.shields.io/badge/LinkedIn-Piyush%20Singh-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:singhpiyush875685@gmail.com"><img src="https://img.shields.io/badge/Email-singhpiyush875685%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:piyushsingh0832@gmail.com"><img src="https://img.shields.io/badge/Email-piyushsingh0832%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 <br clear="right"/>
 
@@ -71,6 +71,6 @@ I design CMOS analog circuits at transistor level and characterize them like a d
 
 | | |
 |---|---|
-| <img src="icons/gmail.svg" width="18"/> Email | [singhpiyush875685@gmail.com](mailto:singhpiyush875685@gmail.com) |
+| <img src="icons/gmail.svg" width="18"/> Email | [piyushsingh0832@gmail.com](mailto:piyushsingh0832@gmail.com) |
 | <img src="icons/linkedin.svg" width="18"/> LinkedIn | [linkedin.com/in/piyush-singh-95bba1321](https://www.linkedin.com/in/piyush-singh-95bba1321) |
 | <img src="icons/web.svg" width="18"/> Portfolio | [piyush3i2.github.io](https://piyush3i2.github.io) |
