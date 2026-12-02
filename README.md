@@ -1,6 +1,6 @@
-<img align="right" src="https://raw.githubusercontent.com/piyush3i2/piyush3i2.github.io/main/src/assets/IMG_20260623_141312.png" alt="Piyush Singh" width="200"/>
 
 # Hi, I'm Piyush Singh
+<img align="right" src="https://raw.githubusercontent.com/piyush3i2/piyush3i2.github.io/main/src/assets/IMG_20260623_141312.png" alt="Piyush Singh" width="200"/>
 
 **Analog / Mixed-Signal IC Design · RTL Hardware · Embedded Systems**
 
